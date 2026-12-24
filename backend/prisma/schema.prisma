@@ -1,0 +1,47 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id       Int       @id @default(autoincrement())
+  name     String    @unique
+  products Product[]
+}
+
+model Product {
+  id            Int          @id @default(autoincrement())
+  name          String
+  brand         String?
+  model         String?
+  serialNumber  String?
+  purchaseDate  DateTime     @db.Date
+  purchasePrice Decimal?     @db.Decimal(10, 2)
+  store         String?
+  notes         String?      @db.Text
+  createdAt     DateTime     @default(now())
+  categoryId    Int?
+  category      Category?    @relation(fields: [categoryId], references: [id])
+  warranty      Warranty?
+  attachments   Attachment[]
+}
+
+model Warranty {
+  id             Int      @id @default(autoincrement())
+  durationMonths Int
+  expiryDate     DateTime @db.Date
+  productId      Int      @unique
+  product        Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+}
+
+model Attachment {
+  id        Int     @id @default(autoincrement())
+  filePath  String
+  fileType  String
+  productId Int
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+}
