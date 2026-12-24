@@ -7,25 +7,39 @@ A local full-stack app for managing products, warranties and invoices.
 ## Getting Started
 
 1. Start MySQL from XAMPP.
-2. CreateeScript, Node.js
- Warranty Vault
+2. Create `backend/.env`:
 
-A local full-stack app for managing products, warra
+```
+DATABASE_URL="mysql://root:@localhost:3306/warranty_vault"
+```
+
 3. Run the backend:
-ocal full-stack app for managing products, warranties and invoices.
 
-**Tech stack:*
+```bash
+cd backend
+npm install
+npx prisma db push
+npx tsx watch src/server.ts
+```
+
 4. In a second terminal, run the frontend:
- managing products, warranties and invoices.
 
-**T
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
 5. Open http://localhost:5173
 
 ## Backup & Restore
 
-Run from thearranties afolder:
-ty Vault
+Run from the `backend` folder:
 
-A local full-stack app for managing products, warranties and invoices.
+```bash
+# Backup
+npx tsx src/backup.ts
 
-**Tech stack:** React, TypeScript, Node.js
+# Restore (into an empty database)
+npx tsx src/restore.ts backups/<folder-name>
+```
