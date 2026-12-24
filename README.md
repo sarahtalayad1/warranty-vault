@@ -43,3 +43,9 @@ npx tsx src/backup.ts
 # Restore (into an empty database)
 npx tsx src/restore.ts backups/<folder-name>
 ```
+##Screenshots
+<img width="913" height="449" alt="لقطة شاشة 2026-12-24 232607" src="https://github.com/user-attachments/assets/03824397-656c-4230-bb0b-c9f9426e3d5e" />
+<img width="892" height="437" alt="لقطة شاشة 2026-12-25 012022" src="https://github.com/user-attachments/assets/991761eb-c8ed-46c5-add9-7bd273bf87bf" />
+<img width="902" height="440" alt="لقطة شاشة 2026-12-24 232626" src="https://github.com/user-attachments/assets/e947eec5-c633-4902-b1b9-aa75265bbdbb" />
+
+
