@@ -1,18 +1,31 @@
 # Warranty Vault
-تطبيق محلي لإدارة المنتجات وضماناتها وفواتيرها.
 
-**التقنيات:** React, TypeScript, Node.js, Express, Prisma, MySQL (XAMPP)
+A local full-stack app for managing products, warranties and invoices.
 
-## التشغيل
-1. شغلي MySQL من XAMPP.
-2. أنشئي `backend/.env` وفيه:
-   `DATABASE_URL="mysql://root:@localhost:3306/warranty_vault"`
-3. في Terminal داخل `backend`:
-   `npm install` ثم `npx prisma db push` ثم `npx tsx watch src/server.ts`
-4. في Terminal ثاني داخل `frontend`:
-   `npm install` ثم `npm run dev`
-5. افتحي http://localhost:5173
+**Tech stack:** React, TypeScript, Node.js, Express, Prisma, MySQL (XAMPP)
 
-## النسخ الاحتياطي (من مجلد backend)
-- نسخ: `npx tsx src/backup.ts`
-- استعادة (على قاعدة فاضية): `npx tsx src/restore.ts backups/اسم-المجلد`
+## Getting Started
+
+1. Start MySQL from XAMPP.
+2. CreateeScript, Node.js
+ Warranty Vault
+
+A local full-stack app for managing products, warra
+3. Run the backend:
+ocal full-stack app for managing products, warranties and invoices.
+
+**Tech stack:*
+4. In a second terminal, run the frontend:
+ managing products, warranties and invoices.
+
+**T
+5. Open http://localhost:5173
+
+## Backup & Restore
+
+Run from thearranties afolder:
+ty Vault
+
+A local full-stack app for managing products, warranties and invoices.
+
+**Tech stack:** React, TypeScript, Node.js
